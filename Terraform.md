@@ -7,7 +7,7 @@ Terraform is used to manage the infrastructure as code, and to improve the effic
 ## Providers
 In this project, the goal was to rely on as little external services as possible.  
 For this reason, only the following providers are used:
-- [bpg/proxmox](https://registry.terraform.io/providers/bpg/proxmox/latest)
+- [bpg/proxmox](https://registry.terraform.io/providers/bpg/proxmox/latest)  
   Used to manage the Proxmox cluster. Starting and stopping VM's, creating new VM's, etc.
-- [hashicorp/kubernetes](https://registry.terraform.io/providers/hashicorp/kubernetes/) 
+- [hashicorp/kubernetes](https://registry.terraform.io/providers/hashicorp/kubernetes/)  
   So far, only used in testing environments. 
