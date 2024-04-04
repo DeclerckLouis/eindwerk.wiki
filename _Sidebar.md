@@ -6,7 +6,7 @@
 
 **Documentation**
 * [[Virtualization]]  
-  * [proxmox](https://www.proxmox.com/en/)  
+  * [proxmox](https://www.proxmox.com/en/)   
   * [k3s](https://k3s.io/)  
   * [k8s](https://kubernetes.io/)  
 * [Abstraction](https://github.com/DeclerckLouis/eindwerk/tree/main/concepts_explained/abstraction)
