@@ -1,9 +1,10 @@
-[[Home]]  
-**Project Management**  
+**[[Home]]**  
+  
+**Project Management**
 * [[RoadMap]]  
 * [Archive](https://github.com/DeclerckLouis/eindwerk/tree/main/.archived) 
 
-**Documentation**  
+**Documentation**
 * [[Virtualization]]  
   * [proxmox](https://www.proxmox.com/en/)  
   * [k3s](https://k3s.io/)  
