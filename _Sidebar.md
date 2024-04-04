@@ -9,7 +9,8 @@
   * [proxmox](https://www.proxmox.com/en/)  
   * [k3s](https://k3s.io/)  
   * [k8s](https://kubernetes.io/)  
-* [[Pipelines]]  
+* [Abstraction](https://github.com/DeclerckLouis/eindwerk/tree/main/concepts_explained/abstraction)
+* [Pipelines](https://github.com/DeclerckLouis/eindwerk/tree/main/concepts_explained/event-based%20pipelines)
   * [Event-Driven-Ansible](https://www.redhat.com/en/technologies/management/ansible/event-driven-ansible)  
   * [Jenkins](https://www.jenkins.io/)  
 * [[Terraform]]  
