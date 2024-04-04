@@ -12,7 +12,8 @@ The final goal of this project is to create a fully automated, self-healing, and
 However, the project is still in the early stages, and there is still a lot of work to be done. For that reason i added a [[RoadMap]] page to keep track of the progress.
 
 ## The sections
-- [[Project Management]]
+- [[Home]]
+- Project Management
   - [[RoadMap]]
   - [Archive](https://github.com/declercklouis/eindwerk/tree/main/.archived)
 - Documentation
