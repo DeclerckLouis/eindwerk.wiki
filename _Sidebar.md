@@ -1,5 +1,3 @@
-**[[Home]]**  
-  
 **Project Management**
 * [[RoadMap]]  
 * [Archive](https://github.com/DeclerckLouis/eindwerk/tree/main/.archived) 
