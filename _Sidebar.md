@@ -8,7 +8,7 @@
   * [k3s](https://k3s.io/)  
   * [k8s](https://kubernetes.io/)  
 * [Abstraction](https://github.com/DeclerckLouis/eindwerk/tree/main/concepts_explained/abstraction)
-* [Pipelines](https://github.com/DeclerckLouis/eindwerk/tree/main/concepts_explained/event-based%20pipelines)
+* [[Pipelines]]
   * [Event-Driven-Ansible](https://www.redhat.com/en/technologies/management/ansible/event-driven-ansible)  
   * [Jenkins](https://www.jenkins.io/)  
 * [[Terraform]]  
