@@ -2,6 +2,10 @@
 The roadmap is a collection of tasks and milestones that need to be completed in order to reach the final goal of the project.  
 Roadmap milestones can be tracked via the issues on the [GitHub repository](https://github.com/declercklouis/eindwerk/issues).  
 
+## Actual TODO's
+- [ ] Add a secret (HMAC) to the webhook for added integrity of the received webhook data. [See EDA Rulebooks](https://github.com/DeclerckLouis/eindwerk/tree/main/ansible/eda_rulebooks/netbox_catcher/README.md)
+
+
 
 ## Current Goals
 ### NetBox  
