@@ -4,6 +4,9 @@ Roadmap milestones can be tracked via the issues on the [GitHub repository](http
 
 ## Actual TODO's
 - [ ] Add a secret (HMAC) to the webhook for added integrity of the received webhook data. [See EDA Rulebooks](https://github.com/DeclerckLouis/eindwerk/tree/main/ansible/eda_rulebooks/netbox_catcher/README.md)
+- [ ] A little script to make IP config for VM's easier in NetBox
+- [ ] Add a custom field to NetBox for a "secondary" cluster? (i.e. a kubernetes cluster on the proxmox cluster?)
+- [ ] Lookup "chaos engineering" and write some scripts to test the self-healing capabilities of the infrastructure
 
 
 
