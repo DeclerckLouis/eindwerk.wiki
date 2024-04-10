@@ -2,7 +2,7 @@
 The roadmap is a collection of tasks and milestones that need to be completed in order to reach the final goal of the project.  
 Roadmap milestones can be tracked via the issues on the [GitHub repository](https://github.com/declercklouis/eindwerk/issues).  
 ```mermaid
-gannt
+gantt
     title Roadmap
     dateFormat  YYYY-MM-DD
     section NetBox
