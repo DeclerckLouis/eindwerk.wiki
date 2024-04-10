@@ -10,10 +10,10 @@ section Research
 Research                    :active,  research,   17-03-2024, 27-05-2024
 
 section NetBox
-Installation Netbox         :done,    nb_inst,    19-03-17, 1d 
-Inventory NetBox            :active,  nb_inv,     19-03-17, 27-05-2024
-Dynamic Ansible Inventory   :done,    nb_dyn_inv, 20-03-17, 2d
-NetBox Webhook Triggers     :active,  nb_webhook, 27-03-17, 30-05-2024
+Installation Netbox         :done,    nb_inst,    19-03-2024, 1d 
+Inventory NetBox            :active,  nb_inv,     19-03-2024, 27-05-2024
+Dynamic Ansible Inventory   :done,    nb_dyn_inv, 20-03-2024, 2d
+NetBox Webhook Triggers     :active,  nb_webhook, 27-03-2024, 30-05-2024
 ```
 
 
