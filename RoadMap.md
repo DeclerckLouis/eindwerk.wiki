@@ -3,7 +3,7 @@ The roadmap is a collection of tasks and milestones that need to be completed in
 Roadmap milestones can be tracked via the issues on the [GitHub repository](https://github.com/declercklouis/eindwerk/issues).  
 ```mermaid
 gantt
-dateFormat  DD-MM-YY
+dateFormat  DD-MM-YYYY
 title Roadmap
 
 section Research
