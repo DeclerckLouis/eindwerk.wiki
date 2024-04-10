@@ -3,11 +3,17 @@ The roadmap is a collection of tasks and milestones that need to be completed in
 Roadmap milestones can be tracked via the issues on the [GitHub repository](https://github.com/declercklouis/eindwerk/issues).  
 ```mermaid
 gantt
-dateFormat  YYYY-MM-DD
+dateFormat  DD-MM-YY
 title Roadmap
 
+section Research
+Research                    :active,  research,   17-03-2024, 27-05-2024
+
 section NetBox
-Installation Netbox :done, nb_inst, 2024-03-17, 1d 
+Installation Netbox         :done,    nb_inst,    19-03-17, 1d 
+Inventory NetBox            :active,  nb_inv,     19-03-17, 27-05-2024
+Dynamic Ansible Inventory   :done,    nb_dyn_inv, 20-03-17, 2d
+NetBox Webhook Triggers     :active,  nb_webhook, 27-03-17, 30-05-2024
 ```
 
 
