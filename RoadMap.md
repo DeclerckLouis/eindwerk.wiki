@@ -1,21 +1,6 @@
 # RoadMap
 The roadmap is a collection of tasks and milestones that need to be completed in order to reach the final goal of the project.  
 Roadmap milestones can be tracked via the issues on the [GitHub repository](https://github.com/declercklouis/eindwerk/issues).  
-```mermaid
-gantt
-dateFormat  DD-MM-YYYY
-title Roadmap
-
-section Research
-Research                    :active,  research,   17-03-2024, 27-05-2024
-
-section NetBox
-Installation Netbox         :done,    nb_inst,    19-03-2024, 1d 
-Inventory NetBox            :active,  nb_inv,     19-03-2024, 27-05-2024
-Dynamic Ansible Inventory   :done,    nb_dyn_inv, 20-03-2024, 2d
-NetBox Webhook Triggers     :active,  nb_webhook, 27-03-2024, 30-05-2024
-```
-
 
 ## Actual TODO's
 - [ ] Add a secret (HMAC) to the webhook for added integrity of the received webhook data. [See EDA Rulebooks](https://github.com/DeclerckLouis/eindwerk/tree/main/ansible/eda_rulebooks/netbox_catcher/README.md)
