@@ -6,22 +6,22 @@ gantt
     title Roadmap
     dateFormat  YYYY-MM-DD
     section NetBox
-    NetBox installation :done, des1, 2021-03-01, 2021-03-01
-    NetBox inventory :done, des2, after des1, 2021-03-01, 2021-03-01
-    Dynamic Ansible inventory :done, des3, after des2, 2021-03-01, 2021-03-01
-    NetBox webhook triggers :done, des4, after des3, 2021-03-01, 2021-03-01
+    NetBox installation                                 :done, des1, 2024-03-17, 1d
+    NetBox inventory                                    :done, des2, after des1, 3d
+    <!-- Dynamic Ansible inventory                           :done, des3, after des2, 2021-03-01, 2021-03-01
+    NetBox webhook triggers                             :done, des4, after des3, 2021-03-01, 2021-03-01
     section Event-Driven Ansible
-    Event-Driven Ansible setup :done, des5, 2021-03-01, 2021-03-01
-    Event-driven Ansible triggers from NetBox :done, des6, after des5, 2021-03-01, 2021-03-01
-    Event-driven Ansible triggers from Zabbix :active, des7, after des6, 2021-03-01, 2021-03-01
-    Event-driven Ansible triggers based on NetBox tags :active, des8, after des7, 2021-03-01, 2021-03-01
+    Event-Driven Ansible setup                          :done, des5, 2021-03-01, 2021-03-01
+    Event-driven Ansible triggers from NetBox           :done, des6, after des5, 2021-03-01, 2021-03-01
+    Event-driven Ansible triggers from Zabbix           :active, des7, after des6, 2021-03-01, 2021-03-01
+    Event-driven Ansible triggers based on NetBox tags  :active, des8, after des7, 2021-03-01, 2021-03-01
     section ProxMox
-    ProxMox cluster setup :done, des9, 2021-03-01, 2021-03-01
-    ProxMox cluster monitoring -> zabbix :done, des10, after des9, 2021-03-01, 2021-03-01
-    ProxMox VM templates -> packer :done, des11, after des10, 2021-03-01, 2021-03-01
-    ProxMox VM deployment -> terraform :done, des12, after des11, 2021-03-01, 2021-03-01
-    ProxMox VM configuration -> ansible :done, des13, after des12, 2021-03-01, 2021-03-01
-    Dynamic Node selection for ProxMox VM deployment :done, des14, after des13, 2021-03-01, 2021-03-01
+    ProxMox cluster setup                               :done, des9, 2021-03-01, 2021-03-01
+    ProxMox cluster monitoring -> zabbix                :done, des10, after des9, 2021-03-01, 2021-03-01
+    ProxMox VM templates -> packer                      :done, des11, after des10, 2021-03-01, 2021-03-01
+    ProxMox VM deployment -> terraform                  :done, des12, after des11, 2021-03-01, 2021-03-01
+    ProxMox VM configuration -> ansible                 :done, des13, after des12, 2021-03-01, 2021-03-01
+    Dynamic Node selection for ProxMox VM deployment    :done, des14, after des13, 2021-03-01, 2021-03-01 -->
 ```
 
 
